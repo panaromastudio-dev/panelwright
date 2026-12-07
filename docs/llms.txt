@@ -8,6 +8,7 @@
 - Requires: SketchUp 2021 or newer, Pro or Studio, Windows or macOS. It does not run in SketchUp Free or Go on the web.
 - Price: $29 per month, $290 per year, or $490 once (perpetual, 12 months of updates). Teams: 3 seats $690 per year, 10 seats $1,990 per year.
 - Free trial: 10 days, every feature, no credit card
+- Offline: works offline day to day. The only network calls are the update check, licence activation and diagnostics you choose to send.
 - Refund: 14-day money-back guarantee
 - Languages: English, Español, Türkçe, Русский, 中文, Монгол
 - Units: millimetres or fractional inches; A4 or Letter documents
