@@ -43,3 +43,9 @@ support@panelwright.app
 - Free trial: 3 days, no credit card
 - Not CFD: the wind study is a simple, fast estimate for early design
 - Pages: [SunLab (English)](https://panelwright.app/sunlab.html), [SunLab (Монгол)](https://panelwright.app/mn/sunlab.html)
+
+# Aya
+
+> Aya is a music player and home screen app for aftermarket Android car head units (Android 6.0 or newer). USB music, OpenStreetMap map, control from a phone through a QR code, ten themes, its own start-up film, English and Mongolian. $2 one-time, APK download. Not for CarPlay, factory systems without Android, or iPhone. Made by Panorama Studio, Ulaanbaatar.
+
+- [Aya](https://panelwright.app/aya.html): features, screens, installation, FAQ and purchase
